@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Prompt autofill",
+    "description": "Matches prompt templates from the composer draft, lists multiple candidates, and fills the chosen template when its whole row is clicked, inserting the original text when {{input}} is present and appending the template after the original input when absent so the original input is always kept; includes undo, ignore, and adding, editing, switching, deleting, or bulk-deleting any template. Seeds an editable new-term explanation template into My templates on first use and stores settings and templates locally. Runs locally with no network, model calls, or automatic sending."
+  }
+}
